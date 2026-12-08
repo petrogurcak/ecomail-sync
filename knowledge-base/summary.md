@@ -1,10 +1,15 @@
 # Ecomail Sync - Souhrnný Report
 
-**Vygenerováno:** 2026-12-07T02:15:29.795Z
-**Poslední synchronizace:** 2026-12-07T02:15:29.794Z
+**Vygenerováno:** 2026-12-08T02:14:32.070Z
+**Poslední synchronizace:** 2026-12-08T02:14:32.069Z
 **Celkem synchronizováno:** 50 kampaní
 
 ## Nově synchronizované kampaně (50)
+
+- **říjen /nove menu (copy) (copy) (copy) (copy)** (177)
+  - Předmět: Eshop plníme a plníme | 🎄  2 originální limitky pod stromeček
+  - Datum: 2026-12-07 14:25:05
+  - Příjemců: 4141
 
 - **říjen /nove menu (copy) (copy) (copy)** (175)
   - Předmět: Vánoční e-shop je "ON"🎄 | Cukroví, vosí bonboniéra, vaječňák…
@@ -251,11 +256,6 @@
   - Datum: 2025-03-21 07:02:19
   - Příjemců: 4517
 
-- **Večeře (copy) (copy)** (123)
-  - Předmět: 👹 8 novinek | Semly a smažené vdolky|  Večerní Pop-up 🔥
-  - Datum: 2025-02-25 17:14:32
-  - Příjemců: 4499
-
 
 ---
 
@@ -263,4 +263,4 @@
 
 - **Celkový počet synchronizovaných kampaní:** 50
 - **Počet sledovaných ID v cache:** 50
-- **ID poslední kampaně:** 175
+- **ID poslední kampaně:** 177
