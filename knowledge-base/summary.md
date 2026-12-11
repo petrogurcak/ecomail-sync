@@ -1,7 +1,7 @@
 # Ecomail Sync - Souhrnný Report
 
-**Vygenerováno:** 2026-12-10T02:17:50.543Z
-**Poslední synchronizace:** 2026-12-10T02:17:50.542Z
+**Vygenerováno:** 2026-12-11T02:17:15.256Z
+**Poslední synchronizace:** 2026-12-11T02:17:15.255Z
 **Celkem synchronizováno:** 50 kampaní
 
 ## Nově synchronizované kampaně (50)
