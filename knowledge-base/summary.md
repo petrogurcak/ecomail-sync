@@ -1,10 +1,15 @@
 # Ecomail Sync - Souhrnný Report
 
-**Vygenerováno:** 2026-12-14T02:17:59.598Z
-**Poslední synchronizace:** 2026-12-14T02:17:59.598Z
+**Vygenerováno:** 2026-12-15T02:16:49.779Z
+**Poslední synchronizace:** 2026-12-15T02:16:49.778Z
 **Celkem synchronizováno:** 50 kampaní
 
 ## Nově synchronizované kampaně (50)
+
+- **říjen /nove menu (copy) (copy) (copy) (copy) (copy)** (179)
+  - Předmět: 💡Velmi důležitá čísla 💡 | Psali jste a tak je ZPĚT.. | Vánoční pop-up 🎄
+  - Datum: 2026-12-14 13:37:39
+  - Příjemců: 4161
 
 - **říjen /nove menu (copy) (copy) (copy) (copy)** (177)
   - Předmět: Eshop plníme a plníme | 🎄  2 originální limitky pod stromeček
@@ -251,11 +256,6 @@
   - Datum: 2025-03-26 14:50:03
   - Příjemců: 4498
 
-- **Večeře (copy) (copy) (copy)** (124)
-  - Předmět: 🔥 7 novinek  | Láká vás kombinace čokoláda, karamel a arašídy? Tak to musíte vidět..
-  - Datum: 2025-03-21 07:02:19
-  - Příjemců: 4517
-
 
 ---
 
@@ -263,4 +263,4 @@
 
 - **Celkový počet synchronizovaných kampaní:** 50
 - **Počet sledovaných ID v cache:** 50
-- **ID poslední kampaně:** 177
+- **ID poslední kampaně:** 179
