@@ -1,10 +1,15 @@
 # Ecomail Sync - Souhrnný Report
 
-**Vygenerováno:** 2026-12-24T02:12:34.854Z
-**Poslední synchronizace:** 2026-12-24T02:12:34.853Z
+**Vygenerováno:** 2026-12-25T02:13:01.170Z
+**Poslední synchronizace:** 2026-12-25T02:13:01.169Z
 **Celkem synchronizováno:** 50 kampaní
 
 ## Nově synchronizované kampaně (50)
+
+- **Vouchery** (180)
+  - Předmět: Dárek na poslední chvíli? 🎁 Daruj zážitky - daruj voucher
+  - Datum: 2026-12-24 06:42:23
+  - Příjemců: 4200
 
 - **říjen /nove menu (copy) (copy) (copy) (copy) (copy)** (179)
   - Předmět: 💡Velmi důležitá čísla 💡 | Psali jste a tak je ZPĚT.. | Vánoční pop-up 🎄
@@ -251,11 +256,6 @@
   - Datum: 2025-03-31 14:56:55
   - Příjemců: 4481
 
-- **Večeře (copy) (copy) (copy) (copy)** (125)
-  - Předmět: 🔥 Doraz dnes | Jarní novinky na talíři | Rezervace
-  - Datum: 2025-03-26 14:50:03
-  - Příjemců: 4498
-
 
 ---
 
@@ -263,4 +263,4 @@
 
 - **Celkový počet synchronizovaných kampaní:** 50
 - **Počet sledovaných ID v cache:** 50
-- **ID poslední kampaně:** 179
+- **ID poslední kampaně:** 180
