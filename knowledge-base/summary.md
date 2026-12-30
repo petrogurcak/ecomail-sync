@@ -1,10 +1,15 @@
 # Ecomail Sync - Souhrnný Report
 
-**Vygenerováno:** 2026-12-29T02:20:56.399Z
-**Poslední synchronizace:** 2026-12-29T02:20:56.399Z
+**Vygenerováno:** 2026-12-30T02:12:41.932Z
+**Poslední synchronizace:** 2026-12-30T02:12:41.931Z
 **Celkem synchronizováno:** 50 kampaní
 
 ## Nově synchronizované kampaně (50)
+
+- **Silvestr** (178)
+  - Předmět: 🥳 Silvestr na stůl | Veky na objednávku | Brunch 1. 1.
+  - Datum: 2026-12-29 11:02:12
+  - Příjemců: 4194
 
 - **Vouchery** (180)
   - Předmět: Dárek na poslední chvíli? 🎁 Daruj zážitky - daruj voucher
@@ -251,11 +256,6 @@
   - Datum: 2025-04-12 07:13:33
   - Příjemců: 3405
 
-- **Jaro do Etapy** (126)
-  - Předmět: Jaro z Etapy
-  - Datum: 2025-03-31 14:56:55
-  - Příjemců: 4481
-
 
 ---
 
@@ -263,4 +263,4 @@
 
 - **Celkový počet synchronizovaných kampaní:** 50
 - **Počet sledovaných ID v cache:** 50
-- **ID poslední kampaně:** 180
+- **ID poslední kampaně:** 178
